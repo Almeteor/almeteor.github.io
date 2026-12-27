@@ -12,6 +12,22 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+  <!-- Event snippet for جهة اتصال conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18658599010/TVvICMrbhtYdEOLAjsFF',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
   <!-- Logo & Favicon -->
   <link rel="icon" type="image/jpeg" href="https://cdn.phototourl.com/uploads/2026-02-10-4ab88b28-9873-4cbb-b5a0-2418d35fcd88.jpg">
   <link rel="apple-touch-icon" href="https://cdn.phototourl.com/uploads/2026-02-10-4ab88b28-9873-4cbb-b5a0-2418d35fcd88.jpg">
